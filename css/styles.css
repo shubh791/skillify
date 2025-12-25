@@ -2626,3 +2626,315 @@ color: #000000;
   }
 }
 
+
+/* =========================================
+   GLOBAL SAFETY FIX (ALL SCREENS)
+========================================= */
+html, body {
+  overflow-x: hidden;
+}
+
+section {
+  width: 100%;
+}
+
+/* =========================================
+   LARGE LAPTOPS (≤1200px)
+========================================= */
+@media (max-width: 1200px) {
+
+  .hero-wrapper,
+  .training-hero-inner,
+  .research-hero {
+    max-width: 100%;
+  }
+
+  .hero-title {
+    font-size: 48px;
+  }
+
+  .training-grid,
+  .research-grid {
+    gap: 36px;
+  }
+}
+
+/* =========================================
+   TABLETS (≤992px)
+========================================= */
+@media (max-width: 992px) {
+
+  /* NAVBAR */
+  .logo-img {
+    height: 64px;
+  }
+
+  /* HERO */
+  .hero-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-right img {
+    width: 80%;
+    margin: auto;
+  }
+
+  /* GRIDS → 2 COL */
+  .steps-grid,
+  .features-wrapper,
+  .training-grid,
+  .why-grid-advanced {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* FAQ */
+  .faq-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .faq-answer-panel {
+    margin-top: 30px;
+  }
+
+  /* APPLY PAGE */
+  .apply-grid {
+    grid-template-columns: 1fr;
+    gap: 60px;
+    text-align: center;
+  }
+
+  .apply-right {
+    justify-content: center;
+  }
+}
+
+/* =========================================
+   MOBILE (≤768px)
+========================================= */
+@media (max-width: 768px) {
+
+  /* SECTIONS PADDING */
+  section {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  /* HERO */
+  .hero-title {
+    font-size: 34px;
+    line-height: 1.3;
+  }
+
+  .hero-lines {
+    font-size: 20px;
+    height: 48px;
+  }
+
+  .hero-desc {
+    font-size: 15px;
+  }
+
+  .hero-right img {
+    width: 90%;
+  }
+
+  /* ALL GRIDS → 1 COL */
+  .steps-grid,
+  .features-wrapper,
+  .training-grid,
+  .research-grid,
+  .why-grid-advanced {
+    grid-template-columns: 1fr;
+  }
+
+  /* TESTIMONIALS */
+  .testimonial-wrapper {
+    height: auto;
+  }
+
+  .testimonial-card {
+    padding: 32px;
+  }
+
+  /* APPLY FORM */
+  .apply-form {
+    max-width: 100%;
+    padding: 36px 26px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE (≤576px)
+========================================= */
+@media (max-width: 576px) {
+
+  /* NAV CTA */
+  .nav-cta {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-top: 12px;
+  }
+
+  /* HEADINGS */
+  h1 { font-size: 26px !important; }
+  h2 { font-size: 24px !important; }
+  h3 { font-size: 20px !important; }
+
+  /* ICONS & IMAGES */
+  .step-card img,
+  .training-card-advanced img,
+  .icon-circle img {
+    width: 72px;
+  }
+
+  /* FOOTER */
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .footer-desc {
+    margin: auto;
+  }
+}
+
+/* =========================================
+   VERY SMALL DEVICES (≤360px)
+========================================= */
+@media (max-width: 360px) {
+
+  .hero-title {
+    font-size: 24px;
+  }
+
+  .hero-lines {
+    font-size: 18px;
+  }
+
+  .apply-form input,
+  .apply-form textarea {
+    font-size: 14px;
+  }
+}
+/* =========================================
+   TESTIMONIAL RESPONSIVE FIX (ALL DEVICES)
+   Works with absolute-position slider
+========================================= */
+
+/* DEFAULT SAFETY (DESKTOP stays same) */
+.testimonial-wrapper {
+  height: 260px;
+}
+
+/* ================= TABLETS ================= */
+@media (max-width: 992px) {
+  .testimonial-wrapper {
+    height: 280px;
+  }
+
+  .testimonial-card {
+    padding: 40px 42px;
+  }
+
+  .quote {
+    font-size: 17px;
+  }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+  .testimonial-wrapper {
+    height: auto;                 /* 🔥 KEY FIX */
+    min-height: 260px;
+  }
+
+  .testimonial-card {
+    position: relative;           /* allow content height */
+    padding: 36px 28px;
+  }
+
+  .quote {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 26px;
+  }
+
+  .testimonial-meta {
+    gap: 14px;
+  }
+
+  .testimonial-meta img {
+    width: 56px;
+    height: 56px;
+  }
+}
+
+/* ================= SMALL MOBILE ================= */
+@media (max-width: 576px) {
+  .testimonial-wrapper {
+    min-height: 240px;
+  }
+
+  .testimonial-card {
+    padding: 30px 22px;
+  }
+
+  .quote {
+    font-size: 15px;
+  }
+
+  .testimonial-meta h4 {
+    font-size: 15px;
+  }
+
+  .testimonial-meta span {
+    font-size: 13px;
+  }
+}
+
+/* ================= VERY SMALL DEVICES ================= */
+@media (max-width: 360px) {
+  .testimonial-wrapper {
+    min-height: 220px;
+  }
+
+  .testimonial-card {
+    padding: 26px 18px;
+  }
+
+  .quote {
+    font-size: 14px;
+  }
+}
+/* =====================================
+   MOBILE FIX – HERO + TESTIMONIAL FLOW
+===================================== */
+
+@media (max-width: 768px) {
+
+  /* HERO should NOT vertically center content */
+  .hero {
+    min-height: auto;
+    display: block;
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  /* Testimonial wrapper flows normally */
+  .testimonial-wrapper {
+    height: auto;
+    min-height: unset;
+    margin-top: 40px;
+  }
+
+  .testimonial-card {
+    position: relative;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}
+
+
