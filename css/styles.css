@@ -2915,24 +2915,23 @@ section {
 
 @media (max-width: 768px) {
 
-  /* HERO should NOT vertically center content */
-  .hero {
-    min-height: auto;
-    display: block;
-    padding-top: 60px;
-    padding-bottom: 60px;
-  }
-
-  /* Testimonial wrapper flows normally */
+  /* ✅ wrapper ko auto height do */
   .testimonial-wrapper {
-    height: auto;
-    min-height: unset;
-    margin-top: 40px;
+    height: auto !important;
+    min-height: unset !important;
+    overflow: visible !important;
   }
 
+  /* ✅ cards ko normal document flow me lao */
   .testimonial-card {
-    position: relative;
-    transform: none !important;
+    position: relative !important;
+    inset: unset !important;
+
     opacity: 1 !important;
+    transform: none !important;
+
+    margin-bottom: 24px;
   }
+
 }
+
